@@ -127,7 +127,7 @@ mobile-viewer/
 ### 1. 获取并初始化
 
 ```powershell
-git clone <your-repo-url> mobile-viewer
+git clone https://github.com/limingalter/mobile-viewer.git
 cd mobile-viewer
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```

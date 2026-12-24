@@ -5,6 +5,14 @@
   "description": "A zero-dependency self-hosted gallery for your phone: browse photos, videos and documents stored on your computer, import from the phone album, and move files to a recoverable trash.",
   "license": "MIT",
   "author": "mobile-viewer contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/limingalter/mobile-viewer.git"
+  },
+  "homepage": "https://github.com/limingalter/mobile-viewer#readme",
+  "bugs": {
+    "url": "https://github.com/limingalter/mobile-viewer/issues"
+  },
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
