@@ -1,0 +1,26 @@
+{
+  "name": "mobile-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A zero-dependency self-hosted gallery for your phone: browse photos, videos and documents stored on your computer, import from the phone album, and move files to a recoverable trash.",
+  "license": "MIT",
+  "author": "mobile-viewer contributors",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/server.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "gallery",
+    "photo-viewer",
+    "self-hosted",
+    "android",
+    "webview",
+    "nodejs",
+    "tailscale",
+    "media-server"
+  ]
+}

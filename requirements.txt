@@ -1,0 +1,4 @@
+# Optional Python tooling only. The Node.js server itself has NO dependencies.
+# Used by: make_thumbs.py, fix_times.py, make_icon.py
+Pillow>=10
+pillow-heif>=0.18

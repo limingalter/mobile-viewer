@@ -1,0 +1,27 @@
+# runtime data (thumbnails, trash, logs, undated.json)
+data/
+
+# Android build intermediates (the built android/mobile-gallery.apk is kept)
+android/build/
+android/.gradle/
+
+# signing material must never be committed
+*.keystore
+*.jks
+keystore.properties
+
+# dependencies / caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local noise
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
